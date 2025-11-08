@@ -1,0 +1,44 @@
+# Ren'Py cache files
+*.rpyc
+*.rpymc
+*.rpyb
+game/cache/
+
+# Save files
+game/saves/
+
+# Log and error files
+*.log
+log.txt
+traceback.txt
+errors.txt
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Build files
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+
+# Distribution files
+dist/
+build/
+*.egg-info/
